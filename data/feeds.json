@@ -1,10 +1,86 @@
 {
-  "last_updated": "2026-11-28T15:58:31.892691+00:00",
+  "last_updated": "2026-11-29T16:01:06.955918+00:00",
   "item_count": 70,
   "failed_sources": [
     "Hacker News"
   ],
   "items": [
+    {
+      "id": "616990697e3aea3e792a95ecc7f62c89",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-11-29T15:16:42+00:00",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "a3310119a9f3bd8ba6eae9b61f78e605",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-11-29T14:20:29+00:00",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "bdb5d3d88fa6cc95944c3502e0f05ddd",
+      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33544",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-11-29T09:24:12+00:00",
+      "summary": "The \"SANS 2026 Holiday Hack Challenge : The Pyramid on the Ice\" is now open and can be found here .",
+      "tags": []
+    },
+    {
+      "id": "fbd5ae059d3d3830809aca54d5a99c3a",
+      "title": "#xa;YARA-X 1.24.0 YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33542",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-11-29T09:23:32+00:00",
+      "summary": "YARA-X& x26; 39& x26; x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "f7364d382f186d6a9bce9e045e14a898",
+      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33540",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-11-29T09:21:14+00:00",
+      "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "8e663ed87d617748a9cd9e6d7273ec90",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-11-28T17:45:59+00:00",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
     {
       "id": "21c7603cc0aa014831d4f9629e36c8be",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -198,41 +274,6 @@
       ]
     },
     {
-      "id": "0420f6f074343762a173b1a9151a32aa",
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-26T21:06:22+00:00",
-      "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "b2ba7762f4f2a4493867b21fe767c027",
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-26T17:58:42+00:00",
-      "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-      "tags": []
-    },
-    {
-      "id": "286bf29719f439a77cacfdd7f6a7fe2f",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-26T17:15:27+00:00",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "tags": []
-    },
-    {
       "id": "9b76dd1191113e5b4206b3932a451090",
       "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
@@ -277,6 +318,19 @@
       "tags": []
     },
     {
+      "id": "e5c5ab601d5d1a2c4c5dcd8866422b69",
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-11-25T14:06:06+00:00",
+      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
       "id": "7995dd2302b8a6c48d5b7ace534e4138",
       "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
@@ -307,6 +361,17 @@
       "source_color": "#e74c3c",
       "published": "2026-11-25T02:00:03+00:00",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "8e2b2a6db11b0a0e49332d806e0b1ac7",
+      "title": "What Chasing the Holy Grail of Hacking Was Like",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-11-24T23:30:19+00:00",
+      "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
       "tags": []
     },
     {
@@ -609,30 +674,6 @@
       ]
     },
     {
-      "id": "dea15aeedf56b5ce0ec8a2b999e465dd",
-      "title": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
-      "url": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-19T19:57:31+00:00",
-      "summary": "November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "f7211062723331b3a0441b08cb832286",
-      "title": "Navigating Vulnerability Hysteria in the AI Era",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-19T19:46:44+00:00",
-      "summary": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
-      "tags": []
-    },
-    {
       "id": "ecd5e429ce198f77331514ddd927361e",
       "title": "ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, (Thu, Nov 19th)",
       "url": "https://isc.sans.edu/diary/rss/33536",
@@ -641,28 +682,6 @@
       "source_color": "#e74c3c",
       "published": "2026-11-19T02:00:03+00:00",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "tags": []
-    },
-    {
-      "id": "911c968ad91f92702bfc1269c19c6e68",
-      "title": "Treat Your Honeypot Analysis Like Code: Git, Pull Requests and a Human Gate for AI Guest Diary , (Wed, Nov 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33534",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-19T01:53:48+00:00",
-      "summary": "This is a Guest Diary by Kevin Truong, an ISC intern as part of the SANS.edu BACS program",
-      "tags": []
-    },
-    {
-      "id": "566b0d51d711100d9b4f85d3bc1b3b28",
-      "title": "Java4Shell, NGINX2Shell and more: Why we are not at \"Yellow\", (Wed, Nov 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33532",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-18T19:54:50+00:00",
-      "summary": "About a month ago, we went to Infocon Yellow for the first time in a few years. We decided to address the php2shell vulnerability and alert our readers to its significant impact. Following php2shell, we had a number of vulnerabilities and events that may also have scored high enough to trigger an Infocon \"Yellow\" infocon . In the last few days, we …",
       "tags": []
     },
     {
@@ -685,17 +704,6 @@
       "source_color": "#ff6b35",
       "published": "2026-11-18T02:52:04+00:00",
       "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected…",
-      "tags": []
-    },
-    {
-      "id": "c0b8e4421746b778f57bdffd950d9a48",
-      "title": "ISC Stormcast For Wednesday, November 18th, 2026 https://isc.sans.edu/podcastdetail/10184, (Wed, Nov 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33528",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-18T02:00:03+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "tags": []
     },
     {
