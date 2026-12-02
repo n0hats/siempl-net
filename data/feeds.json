@@ -1,10 +1,323 @@
 {
-  "last_updated": "2026-11-30T19:58:22.836745+00:00",
+  "last_updated": "2026-12-02T04:01:57.630627+00:00",
   "item_count": 70,
   "failed_sources": [
     "Hacker News"
   ],
   "items": [
+    {
+      "id": "0ff9c8b8b0849a0758ce1cd4da5365a8",
+      "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+      "url": "https://isc.sans.edu/diary/rss/33566",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-02T02:00:02+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "60b0c466804e7e88f3a9c6f96daf33e0",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T21:59:05+00:00",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "tags": [
+        "PATCH",
+        "BREACH"
+      ]
+    },
+    {
+      "id": "0f8730e5a547188bb0ef6e87eb1947a5",
+      "title": "Canada Spots AI Threats to Government Networks",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-01T21:33:10+00:00",
+      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+      "tags": []
+    },
+    {
+      "id": "43e72928a3abeb4d68566ed0488d69de",
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-01T21:09:18+00:00",
+      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "tags": []
+    },
+    {
+      "id": "4505a4e996b2b93a8d0f562a2adb62d3",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T20:35:25+00:00",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "tags": []
+    },
+    {
+      "id": "4e393157eba1557a181bb198d363ddf9",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T19:59:41+00:00",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "tags": []
+    },
+    {
+      "id": "537729a71dbb1279d785d7ad6182f9f2",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T18:07:57+00:00",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "053e11dd93cb2686fbc26cd023005035",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T17:50:15+00:00",
+      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "tags": []
+    },
+    {
+      "id": "cc28b7fbc004b80910fdb79b73cc53bf",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T16:10:33+00:00",
+      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "tags": []
+    },
+    {
+      "id": "ea240d45f001c362abe9da1ec44bdabf",
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-01T15:42:30+00:00",
+      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+      "tags": []
+    },
+    {
+      "id": "d496ce82b3d48cc6bfea8f675db7a7e1",
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T15:01:11+00:00",
+      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+      "tags": []
+    },
+    {
+      "id": "35d56d4f12deb129b7333da1cfa2908c",
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T14:18:36+00:00",
+      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "ba9fbaa32e4d26bf84dbb7bfd77b9d46",
+      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33564",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-01T13:13:06+00:00",
+      "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in addition to the usual diaries dealing with various aspects of cyber security. In these short art…",
+      "tags": []
+    },
+    {
+      "id": "1ce988b501e9b305483d3584a515664a",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T13:08:08+00:00",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "d3ee03e284b31fb304d1b45ef697c06e",
+      "title": "A Three-Point Plan for AI Regulation",
+      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "source": "Schneier on Security",
+      "source_category": "analysis",
+      "source_color": "#2ecc71",
+      "published": "2026-12-01T12:02:04+00:00",
+      "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month s elections demonstrated the American public s urgent demand for change. But they also revealed a glaring problem for the Democrats policy agenda: they haven t presented a compelling plan around AI. This is important, because AI isn t just a politica…",
+      "tags": []
+    },
+    {
+      "id": "feaf442c96b7642d2deb3f80fadb3871",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T11:56:28+00:00",
+      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "tags": []
+    },
+    {
+      "id": "a8a47e06aa5df76ce626687c58036f93",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T10:47:28+00:00",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "tags": []
+    },
+    {
+      "id": "122b94fe51f38d59958d1120ecfd9ad7",
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33562",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-01T08:46:04+00:00",
+      "summary": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers whether in the form of identification of vulnerabilities in the Linux kernel 1 , discovery of new exploitation vectors for vulnerabilities in PHP 2 , or somewhat outside of the realm of cyber se…",
+      "tags": []
+    },
+    {
+      "id": "a6e05b2e4a6142bcf9053a5dc2dbde94",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-01T07:00:00+00:00",
+      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "tags": []
+    },
+    {
+      "id": "5ed0e72cd8daa98f5cabdf653dd4f748",
+      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33560",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-01T02:00:02+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "165ea8d8d2b6fd86b0450bdd9b6197ae",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-11-30T23:16:29+00:00",
+      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "3f8d8b842112721753a3c68f2fbae1a4",
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-11-30T23:02:20+00:00",
+      "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+      "tags": []
+    },
+    {
+      "id": "78e62c6acb01a9097669a3b082224d70",
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-11-30T22:09:52+00:00",
+      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+      "tags": []
+    },
+    {
+      "id": "17f164bca39ece705267bdbdf54bd268",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-11-30T21:26:26+00:00",
+      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "tags": [
+        "PATCH",
+        "BREACH"
+      ]
+    },
+    {
+      "id": "d9ed216c2a76ecfec9b60a107ffe2e35",
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-11-30T20:48:18+00:00",
+      "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+      "tags": []
+    },
+    {
+      "id": "a1f638c711c8f577438c978aba6308c9",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-11-30T20:18:59+00:00",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "20a0c070abe706ddb6aea779fd1b8197",
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-11-30T19:36:32+00:00",
+      "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+      "tags": []
+    },
     {
       "id": "b5b10bc9b809908ea19411d21f806375",
       "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
@@ -39,20 +352,6 @@
       "tags": []
     },
     {
-      "id": "0a2b903bfae80cfe11e74e8f8bd90edb",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T16:20:14+00:00",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "tags": [
-        "CVE",
-        "BREACH"
-      ]
-    },
-    {
       "id": "185b842db14e8a7344b374319c803ec2",
       "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
       "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
@@ -61,39 +360,6 @@
       "source_color": "#9b59b6",
       "published": "2026-11-30T15:48:50+00:00",
       "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
-      "tags": []
-    },
-    {
-      "id": "327a7063586a1cd777f698270fb5bebf",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T15:01:11+00:00",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-      "tags": []
-    },
-    {
-      "id": "8b82a8c910e2a04dfaf084cc3b456864",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T13:08:08+00:00",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "tags": []
-    },
-    {
-      "id": "d8f53b752982dbb369dee32fedcd5b8a",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T12:39:54+00:00",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
       "tags": []
     },
     {
@@ -108,43 +374,6 @@
       "tags": []
     },
     {
-      "id": "75b928c6e5e94dfffd0af73123d035d5",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T11:24:10+00:00",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-      "tags": []
-    },
-    {
-      "id": "831e56b9ea11edc2f7da07fd83771bf5",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T10:10:14+00:00",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "e238fa04f64857d55acf10ea25db6d4a",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T08:53:56+00:00",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
       "id": "d7bc03673f55cf99e0d5cc12fb0734ef",
       "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
       "url": "https://isc.sans.edu/diary/rss/33558",
@@ -154,32 +383,6 @@
       "published": "2026-11-30T02:00:03+00:00",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "tags": []
-    },
-    {
-      "id": "616990697e3aea3e792a95ecc7f62c89",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-29T15:16:42+00:00",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "a3310119a9f3bd8ba6eae9b61f78e605",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-29T14:20:29+00:00",
-      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-      "tags": [
-        "BREACH"
-      ]
     },
     {
       "id": "bdb5d3d88fa6cc95944c3502e0f05ddd",
@@ -219,30 +422,6 @@
       ]
     },
     {
-      "id": "8e663ed87d617748a9cd9e6d7273ec90",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-28T17:45:59+00:00",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "21c7603cc0aa014831d4f9629e36c8be",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-28T15:32:49+00:00",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "tags": []
-    },
-    {
       "id": "29d02281f8d484944ac39ffe50027d1a",
       "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
       "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
@@ -254,44 +433,6 @@
       "tags": []
     },
     {
-      "id": "7d1dde138b52e93e68a100854bba7884",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-27T19:26:04+00:00",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "tags": []
-    },
-    {
-      "id": "c45d6dda9f12e4181cdc781d88418363",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-27T18:57:42+00:00",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "35001d51f5598c50f3ab9f6dae8b4216",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-27T17:06:13+00:00",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "tags": [
-        "0DAY",
-        "PATCH"
-      ]
-    },
-    {
       "id": "ac0bfbd425f35ca982baf4aa48d688e3",
       "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
       "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
@@ -300,30 +441,6 @@
       "source_color": "#9b59b6",
       "published": "2026-11-27T15:27:20+00:00",
       "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-      "tags": []
-    },
-    {
-      "id": "eb2f06f2c81229e87e9e669ddde79d6e",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-27T15:09:40+00:00",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "a9b4c8c238288a004918945b3879aad8",
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-27T14:00:00+00:00",
-      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
       "tags": []
     },
     {
@@ -461,6 +578,17 @@
       "tags": []
     },
     {
+      "id": "a9b4c8c238288a004918945b3879aad8",
+      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-11-24T21:36:11+00:00",
+      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
+      "tags": []
+    },
+    {
       "id": "4dde2914dcaa5fbd4c7f5a80af2cf5f4",
       "title": "How Southeastern University Got a Handle on Its Data",
       "url": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
@@ -480,30 +608,6 @@
       "source_color": "#2ecc71",
       "published": "2026-11-24T12:06:50+00:00",
       "summary": "This essay originally appeared as part of a round table in The Free Press entitled Is America’s Infrastructure Under Attack? Microsoft, the FAA, banks, United Airlines, the NSA it s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they re not the result of cyberattacks. They re not even …",
-      "tags": []
-    },
-    {
-      "id": "7f8ea8cd068e2a0c59e8d933de7a6bca",
-      "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33550",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-24T02:32:00+00:00",
-      "summary": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this subnet and it is still ongoing as of this writing.",
-      "tags": [
-        "0DAY"
-      ]
-    },
-    {
-      "id": "026e3ed2139999d65501ea030ec02aaf",
-      "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-      "url": "https://isc.sans.edu/diary/rss/33552",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-24T02:00:04+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "tags": []
     },
     {
@@ -553,19 +657,6 @@
       ]
     },
     {
-      "id": "6f4e02202d83629072093c85d34d0f36",
-      "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-23T16:17:21+00:00",
-      "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
-      "tags": [
-        "0DAY"
-      ]
-    },
-    {
       "id": "dcb1e49d6f398dccd5142a831e2b9aa3",
       "title": "Humans Have Rights. Machines Do Not.",
       "url": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
@@ -574,39 +665,6 @@
       "source_color": "#2ecc71",
       "published": "2026-11-23T12:00:54+00:00",
       "summary": "This essay originally appeared in Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot s words were speech that its use…",
-      "tags": []
-    },
-    {
-      "id": "fa6a4f85288360a3c428ac6c10a77e35",
-      "title": "ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33548",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-23T02:00:04+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "tags": []
-    },
-    {
-      "id": "53a3b6fc5a72a005f76daa98dd2c79a1",
-      "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33530",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-22T18:40:18+00:00",
-      "summary": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.",
-      "tags": []
-    },
-    {
-      "id": "b35b7cb1c6b99c8cab9170f96271f459",
-      "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
-      "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-21T01:31:23+00:00",
-      "summary": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice.",
       "tags": []
     },
     {
@@ -634,64 +692,6 @@
       "tags": []
     },
     {
-      "id": "2cd7e41e0463cf325a6f875d5f5974cb",
-      "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-20T21:03:27+00:00",
-      "summary": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
-      "tags": [
-        "0DAY",
-        "PATCH"
-      ]
-    },
-    {
-      "id": "819271e4c28ee0b9e1428ba7bf97b152",
-      "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-20T20:43:45+00:00",
-      "summary": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
-      "tags": []
-    },
-    {
-      "id": "ae7f06fd30690ad74df857d5deca9eaa",
-      "title": "In Security, Words Matter as Much as Tools — Maybe More",
-      "url": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-20T18:35:40+00:00",
-      "summary": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
-      "tags": []
-    },
-    {
-      "id": "bcc6ac46d6dfbf814c1954a322f92699",
-      "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-      "url": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-20T17:04:04+00:00",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
-      "tags": []
-    },
-    {
-      "id": "6b574d103fe19f59c7392122693c8187",
-      "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
-      "url": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-20T13:51:30+00:00",
-      "summary": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
-      "tags": []
-    },
-    {
       "id": "7e3e423acf869aaa1c898fe26450b76d",
       "title": "Opening a 400-Year-Old Cryptex",
       "url": "https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html",
@@ -700,17 +700,6 @@
       "source_color": "#2ecc71",
       "published": "2026-11-20T12:04:46+00:00",
       "summary": "Researchers used CT scanning technology to recover the code and open a 400-year-old cryptex padlock. You can buy a USB-drive cryptex .",
-      "tags": []
-    },
-    {
-      "id": "0a25269fdcdc3cccf3b91a2940b79c0d",
-      "title": "France Is Blaming Iran for the Fridge Cyberattack",
-      "url": "https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html",
-      "source": "Schneier on Security",
-      "source_category": "analysis",
-      "source_color": "#2ecc71",
-      "published": "2026-11-18T12:05:35+00:00",
-      "summary": "Interesting : U.S. intelligence agencies have recently reached a low confidence assessment that Iran was responsible for the attacks in France, according to three U.S. officials who spoke on the condition of anonymity to discuss sensitive intelligence. A low confidence assessment generally means that there is some intelligence that points in a cert…",
       "tags": []
     },
     {
