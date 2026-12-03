@@ -1,10 +1,268 @@
 {
-  "last_updated": "2026-12-02T04:01:57.630627+00:00",
+  "last_updated": "2026-12-03T08:43:45.689294+00:00",
   "item_count": 70,
   "failed_sources": [
     "Hacker News"
   ],
   "items": [
+    {
+      "id": "1c00f19f8fd072d427bf08c4b3ae868a",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-03T07:25:58+00:00",
+      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "f6e9476605da77031565c7375f69697b",
+      "title": "Guest Diary Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33546",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-03T03:17:01+00:00",
+      "summary": "#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor #x23 #x3b;39 #x3b;s Degree in Applied Cybersecurity (BACS) program #x5b;1 .",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "87e164e9d19772a7e794225ae4e97920",
+      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33572",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-03T02:00:03+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "f57bc97fc96f70a8d20b0335e2fd52fe",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T22:32:39+00:00",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "68b22114f4a5dcdece79f74a8814947f",
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-02T21:57:23+00:00",
+      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+      "tags": []
+    },
+    {
+      "id": "a05abe8f59c1bf67176490957d9b8ea6",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T21:06:22+00:00",
+      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "tags": []
+    },
+    {
+      "id": "80ea7e3e2ccec12102b4b6d50e1d00b0",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T20:57:23+00:00",
+      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "tags": []
+    },
+    {
+      "id": "7738bb422535d1fe430d439a26e5e250",
+      "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-02T20:53:15+00:00",
+      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+      "tags": []
+    },
+    {
+      "id": "6eb60fa3df23fdae9bfdc9da49dba9cc",
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "url": "https://isc.sans.edu/diary/rss/33570",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-02T20:15:39+00:00",
+      "summary": "People who&&#x23 x26 &#x23 39 ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on port:22 have been trying two of those usernames, claude and openclaw , far more often than before.",
+      "tags": []
+    },
+    {
+      "id": "6b7f4177de7db44b3d803211126e5dd1",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T19:30:57+00:00",
+      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "70763796d6ec8c578c9d3233fb868c0f",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T19:28:48+00:00",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "122b94fe51f38d59958d1120ecfd9ad7",
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33562",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-02T19:03:55+00:00",
+      "summary": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers whether in the form of identification of vulnerabilities in the Linux kernel 1 , discovery of new exploitation vectors for vulnerabilities in PHP 2 , or somewhat outside of the realm of cyber se…",
+      "tags": []
+    },
+    {
+      "id": "f44d914349162abb999da076cc9f92f6",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T17:18:56+00:00",
+      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+      "tags": []
+    },
+    {
+      "id": "9bfdf7f519854d89e0dd46fe24c043ef",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T16:06:23+00:00",
+      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "5ab87fbfce9cd7250016ec88540f1ea7",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "KrebsOnSecurity",
+      "source_category": "threat-intel",
+      "source_color": "#ff6b35",
+      "published": "2026-12-02T15:17:48+00:00",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in…",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "df0fa1f00ce66b18ffc84e3ed436084b",
+      "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-02T14:46:10+00:00",
+      "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+      "tags": []
+    },
+    {
+      "id": "36d4d0fb56cc0a41663b234b66dea831",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T13:05:42+00:00",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "tags": []
+    },
+    {
+      "id": "270d585fba6202c379bc3de296c9707a",
+      "title": "Location Detection Using Quantum Mechanics",
+      "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+      "source": "Schneier on Security",
+      "source_category": "analysis",
+      "source_color": "#2ecc71",
+      "published": "2026-12-02T12:04:37+00:00",
+      "summary": "Totally impractical, but interesting : Here s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn t a phishing scam. You and a trusted second party are the verifiers, whereas whoever made the call is the prover. Each verifier sends random bits to…",
+      "tags": []
+    },
+    {
+      "id": "b188dcfe952f6a51bcd9edb236749b1e",
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T11:31:04+00:00",
+      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "4d3986dd1876d3f7353da17752b8fe75",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T10:16:28+00:00",
+      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "tags": []
+    },
+    {
+      "id": "b3a6ceb1863b57a78bacca560b585041",
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-02T08:54:02+00:00",
+      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "tags": []
+    },
+    {
+      "id": "2ce6e9a62bd0d1f3b04407ab17e83f82",
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-02T07:00:00+00:00",
+      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+      "tags": []
+    },
     {
       "id": "0ff9c8b8b0849a0758ce1cd4da5365a8",
       "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
@@ -75,41 +333,6 @@
       "tags": []
     },
     {
-      "id": "537729a71dbb1279d785d7ad6182f9f2",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T18:07:57+00:00",
-      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "053e11dd93cb2686fbc26cd023005035",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T17:50:15+00:00",
-      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-      "tags": []
-    },
-    {
-      "id": "cc28b7fbc004b80910fdb79b73cc53bf",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T16:10:33+00:00",
-      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-      "tags": []
-    },
-    {
       "id": "ea240d45f001c362abe9da1ec44bdabf",
       "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
       "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
@@ -119,30 +342,6 @@
       "published": "2026-12-01T15:42:30+00:00",
       "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
       "tags": []
-    },
-    {
-      "id": "d496ce82b3d48cc6bfea8f675db7a7e1",
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T15:01:11+00:00",
-      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-      "tags": []
-    },
-    {
-      "id": "35d56d4f12deb129b7333da1cfa2908c",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T14:18:36+00:00",
-      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "tags": [
-        "BREACH"
-      ]
     },
     {
       "id": "ba9fbaa32e4d26bf84dbb7bfd77b9d46",
@@ -156,19 +355,6 @@
       "tags": []
     },
     {
-      "id": "1ce988b501e9b305483d3584a515664a",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T13:08:08+00:00",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
       "id": "d3ee03e284b31fb304d1b45ef697c06e",
       "title": "A Three-Point Plan for AI Regulation",
       "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
@@ -177,50 +363,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-01T12:02:04+00:00",
       "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month s elections demonstrated the American public s urgent demand for change. But they also revealed a glaring problem for the Democrats policy agenda: they haven t presented a compelling plan around AI. This is important, because AI isn t just a politica…",
-      "tags": []
-    },
-    {
-      "id": "feaf442c96b7642d2deb3f80fadb3871",
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T11:56:28+00:00",
-      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-      "tags": []
-    },
-    {
-      "id": "a8a47e06aa5df76ce626687c58036f93",
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T10:47:28+00:00",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "tags": []
-    },
-    {
-      "id": "122b94fe51f38d59958d1120ecfd9ad7",
-      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-      "url": "https://isc.sans.edu/diary/rss/33562",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-01T08:46:04+00:00",
-      "summary": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers whether in the form of identification of vulnerabilities in the Linux kernel 1 , discovery of new exploitation vectors for vulnerabilities in PHP 2 , or somewhat outside of the realm of cyber se…",
-      "tags": []
-    },
-    {
-      "id": "a6e05b2e4a6142bcf9053a5dc2dbde94",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-01T07:00:00+00:00",
-      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
       "tags": []
     },
     {
@@ -233,19 +375,6 @@
       "published": "2026-12-01T02:00:02+00:00",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "tags": []
-    },
-    {
-      "id": "165ea8d8d2b6fd86b0450bdd9b6197ae",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T23:16:29+00:00",
-      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-      "tags": [
-        "PATCH"
-      ]
     },
     {
       "id": "3f8d8b842112721753a3c68f2fbae1a4",
@@ -270,20 +399,6 @@
       "tags": []
     },
     {
-      "id": "17f164bca39ece705267bdbdf54bd268",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T21:26:26+00:00",
-      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "tags": [
-        "PATCH",
-        "BREACH"
-      ]
-    },
-    {
       "id": "d9ed216c2a76ecfec9b60a107ffe2e35",
       "title": "The CISO's Evolving Role: From Risk to Resilience",
       "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
@@ -293,19 +408,6 @@
       "published": "2026-11-30T20:48:18+00:00",
       "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
       "tags": []
-    },
-    {
-      "id": "a1f638c711c8f577438c978aba6308c9",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-11-30T20:18:59+00:00",
-      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "tags": [
-        "BREACH"
-      ]
     },
     {
       "id": "20a0c070abe706ddb6aea779fd1b8197",
@@ -394,32 +496,6 @@
       "published": "2026-11-29T09:24:12+00:00",
       "summary": "The \"SANS 2026 Holiday Hack Challenge : The Pyramid on the Ice\" is now open and can be found here .",
       "tags": []
-    },
-    {
-      "id": "fbd5ae059d3d3830809aca54d5a99c3a",
-      "title": "#xa;YARA-X 1.24.0 YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33542",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-29T09:23:32+00:00",
-      "summary": "YARA-X& x26; 39& x26; x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "f7364d382f186d6a9bce9e045e14a898",
-      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33540",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-29T09:21:14+00:00",
-      "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
-      "tags": [
-        "PATCH"
-      ]
     },
     {
       "id": "29d02281f8d484944ac39ffe50027d1a",
@@ -534,17 +610,6 @@
       "tags": []
     },
     {
-      "id": "113b2b788028bc79b39da078e2416de2",
-      "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
-      "url": "https://isc.sans.edu/diary/rss/33554",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-25T02:00:03+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "tags": []
-    },
-    {
       "id": "8e2b2a6db11b0a0e49332d806e0b1ac7",
       "title": "What Chasing the Holy Grail of Hacking Was Like",
       "url": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
@@ -611,52 +676,6 @@
       "tags": []
     },
     {
-      "id": "aaff4f36f9129e98f0ba89357632c92f",
-      "title": "Industrial Serial Gateways Broadcast That They're Insecure",
-      "url": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-23T22:02:46+00:00",
-      "summary": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
-      "tags": []
-    },
-    {
-      "id": "487e593010259eb66f6af574eaff20b8",
-      "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-      "url": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-23T21:21:42+00:00",
-      "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
-      "tags": []
-    },
-    {
-      "id": "e27ef02fde96c540d53718fc354d1580",
-      "title": "US Cyber Director Pick Signals Shift Toward Expertise",
-      "url": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-23T20:13:48+00:00",
-      "summary": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
-      "tags": []
-    },
-    {
-      "id": "950021fbd4451269d7bfffe189abdc4f",
-      "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-      "url": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-23T17:45:52+00:00",
-      "summary": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
-      "tags": [
-        "RANSOMWARE"
-      ]
-    },
-    {
       "id": "dcb1e49d6f398dccd5142a831e2b9aa3",
       "title": "Humans Have Rights. Machines Do Not.",
       "url": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
@@ -689,17 +708,6 @@
       "source_color": "#2ecc71",
       "published": "2026-11-20T22:04:12+00:00",
       "summary": "This is the story of the largest squid ever filmed, in December 2006 near Japan s Ogasawara Islands. As usual, you can also use this squid post to talk about the security stories in the news that I haven t covered. Blog moderation policy.",
-      "tags": []
-    },
-    {
-      "id": "7e3e423acf869aaa1c898fe26450b76d",
-      "title": "Opening a 400-Year-Old Cryptex",
-      "url": "https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html",
-      "source": "Schneier on Security",
-      "source_category": "analysis",
-      "source_color": "#2ecc71",
-      "published": "2026-11-20T12:04:46+00:00",
-      "summary": "Researchers used CT scanning technology to recover the code and open a 400-year-old cryptex padlock. You can buy a USB-drive cryptex .",
       "tags": []
     },
     {
@@ -799,19 +807,6 @@
       "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
       "tags": [
         "RANSOMWARE"
-      ]
-    },
-    {
-      "id": "a84d74d496ce6928a57d25af1955e18d",
-      "title": "Microsoft Patches More Than 1,400 Security Flaws",
-      "url": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
-      "source": "KrebsOnSecurity",
-      "source_category": "threat-intel",
-      "source_color": "#ff6b35",
-      "published": "2026-10-13T23:24:53+00:00",
-      "summary": "Microsoft today issued updates to fix more than 1,400 security vulnerabilities in its Windows operating systems and other software. Today's epic patch batch dwarfs September's record of nearly 1,000 fixes, which was already about ten times the normal monthly patch load from Redmond.",
-      "tags": [
-        "PATCH"
       ]
     }
   ]
