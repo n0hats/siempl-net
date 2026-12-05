@@ -1,8 +1,370 @@
 {
-  "last_updated": "2026-12-04T15:41:24.502546+00:00",
+  "last_updated": "2026-12-05T16:07:29.023211+00:00",
   "item_count": 95,
   "failed_sources": [],
   "items": [
+    {
+      "id": "809ff6d0d73a375b26a7a2a26b37651a",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-05T15:05:15+00:00",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "43d816bb16542f0b0739f01393729f6f",
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T14:34:08+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "d50079fda8428579465761a863d9159b",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-05T14:10:19+00:00",
+      "summary": "[...]",
+      "tags": []
+    },
+    {
+      "id": "4d60d4d959664f9cacec6c3cfc5d26a8",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T14:04:26+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "3fe43128b6292a0e71b6e9cc885641f5",
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T14:00:02+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "579ad1099b75e0da2ea93ddcc465034b",
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T13:49:49+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "5edac9b3e02d9de4ba484c0e9a0377d3",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T13:19:55+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "920fc11a5962559d45e13643c7c0f3a0",
+      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+      "url": "https://www.emustudio.net/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T13:07:21+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "b9c075d603742af3de34182efbe92598",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T13:06:08+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "093ea95fa5929bfa40eaf94a1d181dcf",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T12:51:07+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "393079a519fc4606cef7bbfa3dddfe60",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T12:50:49+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "524ca109e8626e38475ede4b4e4d602a",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T12:37:21+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "2e48a3655b07646d5d2793c65a29b6fb",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T12:25:26+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "c493d34173d8e52c15523ed1565f8c62",
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T10:41:53+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "cb3b2e11cf9ed6d76046ac719c977ef9",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T08:00:58+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "ee1771a275f2307f33c58f1a855c9ace",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T06:44:19+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "635892d3a62c8081289de037a60870f3",
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T06:29:36+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "6eec1d0c499979ad7cbb6e624c5c5a21",
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T05:29:40+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "58590e37576999d98334f4d257a664a1",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T04:52:49+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "7ce732bca1cd15b3c7dd3b686f2f0237",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T04:34:53+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "6d8e0ed4ab2a671d4ffb38cd529b06c5",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T01:02:50+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "71f10941abb679df1aff9555a2186899",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T00:32:42+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "0b555ef6ffa4f30edf5087e7bb6554e5",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-04T22:28:51+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "ed84e53885a7024b8e819bf3a2d04c39",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "source": "Schneier on Security",
+      "source_category": "analysis",
+      "source_color": "#2ecc71",
+      "published": "2026-12-04T22:03:12+00:00",
+      "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven t covered. Blog moderation policy.",
+      "tags": []
+    },
+    {
+      "id": "8a35a55992e6c9c667341774f1ff8ff1",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-04T21:56:42+00:00",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "tags": []
+    },
+    {
+      "id": "284f45e792a04065dfdf421f9c77e229",
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-04T20:39:25+00:00",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "cee23c9df564ca1668912de90249ef27",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-04T19:18:19+00:00",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "tags": [
+        "CVE"
+      ]
+    },
+    {
+      "id": "9f346c40ba0d49f3b9c3b4242ca65111",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-04T18:09:49+00:00",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "tags": []
+    },
+    {
+      "id": "d664f18cbe973c45d2ff71b4eec1727b",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-04T17:26:31+00:00",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23 x26 &#x23 39 s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One applicati…",
+      "tags": [
+        "CVE",
+        "PATCH",
+        "BREACH"
+      ]
+    },
+    {
+      "id": "53b6aac82a4415d2aedf378777f97dd5",
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-04T16:25:19+00:00",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "tags": []
+    },
+    {
+      "id": "707028a6ea18cbf88c2ba3470308d159",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-04T16:00:11+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "d863de9fb36620719d8ad44542df5d4e",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-04T15:44:29+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
     {
       "id": "31a7f386047653e22bfb7cf911897c8b",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -26,17 +388,6 @@
       "tags": []
     },
     {
-      "id": "7cc7cc762921dd34cb5fbbb6c7716afa",
-      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T14:37:23+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "d29b527fbb40cf95f4206d851738b057",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
@@ -48,36 +399,14 @@
       "tags": []
     },
     {
-      "id": "c75a9e02b7ed845862c8e5e51164831b",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T13:52:04+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "5374be5581071863eae785d8ec8b0342",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T13:35:38+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "92b3518d8c9f49844f480b430574dafc",
-      "title": "Why Aren't We Working Less?",
-      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T13:21:58+00:00",
-      "summary": "Comments",
+      "id": "0830f0b0efe524631c97a12c652645a4",
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-04T14:14:58+00:00",
+      "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
       "tags": []
     },
     {
@@ -92,17 +421,6 @@
       "tags": []
     },
     {
-      "id": "aba8eccb450e72158974f6fff099026b",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T12:37:52+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "97c6aebe6fa5b4cb2ed48ff09a7acf91",
       "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
       "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
@@ -111,17 +429,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-04T12:02:30+00:00",
       "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable sig…",
-      "tags": []
-    },
-    {
-      "id": "36d56c61efbfd6669a76dc1651993aaf",
-      "title": "Got PQC?",
-      "url": "https://www.gotpqc.com",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T11:50:20+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -146,28 +453,6 @@
       "source_color": "#4a9eff",
       "published": "2026-12-04T09:44:22+00:00",
       "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "tags": []
-    },
-    {
-      "id": "7632482e2c0f240df4735a9a0db04b7d",
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T09:34:13+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "7f333cda4e9dc5a1e52b1aed2cf09b66",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T09:15:31+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -197,72 +482,6 @@
       ]
     },
     {
-      "id": "1afe0f51096b4ae433fea9c70d428429",
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T07:29:18+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "cd7a4a309d0d7c6abb22307a8caa8736",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T07:24:44+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "ce6049b8d6a843ce8909ef57a78573af",
-      "title": "Future of Software Is Open Source",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T06:34:56+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "f84043ad99d93b73556e1dc199b8b070",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T05:16:56+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "8cff0910fbb9c7c9d4cdca6b71be7549",
-      "title": "Plain Text Accounting",
-      "url": "https://plaintextaccounting.org/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T04:29:23+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "058feff56ee797f745600bb21b0859a2",
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T04:17:06+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "2e0056ae50bcddf6e4611c1c2ca35cac",
       "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
       "url": "https://isc.sans.edu/diary/rss/33574",
@@ -271,28 +490,6 @@
       "source_color": "#e74c3c",
       "published": "2026-12-04T02:30:12+00:00",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "tags": []
-    },
-    {
-      "id": "89b1d9e858d99caf48449ea1e755b0d3",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T02:12:12+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "fc0e4177387e8599b08a3cc429045624",
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T01:49:01+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -307,17 +504,6 @@
       "tags": [
         "BREACH"
       ]
-    },
-    {
-      "id": "9b38e0b54407931828b92ffc4e0cffed",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T00:55:48+00:00",
-      "summary": "Comments",
-      "tags": []
     },
     {
       "id": "4953cbf028420d1feeda22ab117456b0",
@@ -399,17 +585,6 @@
       "tags": []
     },
     {
-      "id": "c6e94fe1fe479040c7eb0e492d711255",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-03T21:04:26+00:00",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "tags": []
-    },
-    {
       "id": "1ae91800c13291f23a72b49231229f68",
       "title": "What We Missed: 1Password Breached Via GitHub Account",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
@@ -421,142 +596,6 @@
       "tags": [
         "BREACH"
       ]
-    },
-    {
-      "id": "555de6079aa2e15afae8820fabf969ba",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T20:30:54+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "498ee83b07b990d95ce4d3e8782fdffa",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-03T19:21:39+00:00",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "tags": []
-    },
-    {
-      "id": "605d62e0e167dc8caa883662fb03eb7d",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T18:29:02+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "415b2476ba5337f6d01185061bcc0a62",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T17:20:53+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "92c3c483f8c6dfa3c2deb5408cb60fe7",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T16:37:44+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "a7921dfae08071eb82f915418477d019",
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T16:22:57+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "f95c9e59313a0c0b504737a98fa2fcec",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T15:52:34+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "57fe734ad36fa1ba5ce25585c76d5e7a",
-      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T15:11:15+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "646a1aa15e9519423e5bd92756b93e94",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-03T15:01:11+00:00",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "d872cb885afb13020f34c230bde775a2",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-03T14:14:17+00:00",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "tags": []
-    },
-    {
-      "id": "e96ec64609b33555546fa40b518418cd",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-03T13:30:00+00:00",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "f6c7bedde0bc973479eb0c26d7aaaaed",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-03T12:26:38+00:00",
-      "summary": "Comments",
-      "tags": []
     },
     {
       "id": "52abcc55ce7b6bf45fad0fbd09da2ca4",
@@ -660,6 +699,17 @@
       "tags": []
     },
     {
+      "id": "0aefdf8bbb5769a1e42f318da0a9d20a",
+      "title": "SSA from Bytecode: Imperative Pearl",
+      "url": "https://bernsteinbear.com/blog/ssa-bytecode/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-02T15:40:08+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
       "id": "5ab87fbfce9cd7250016ec88540f1ea7",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
@@ -714,6 +764,17 @@
       "source_color": "#e74c3c",
       "published": "2026-12-02T02:00:02+00:00",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "d061780feb0a26ebba03a23c6bdfd3b1",
+      "title": "Making cement in seconds just needs a big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-02T00:13:24+00:00",
+      "summary": "Comments",
       "tags": []
     },
     {
@@ -849,17 +910,6 @@
       "tags": []
     },
     {
-      "id": "8ef3b6a87171743e4ea130afd804505b",
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-11-30T16:34:34+00:00",
-      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator . tools.",
-      "tags": []
-    },
-    {
       "id": "185b842db14e8a7344b374319c803ec2",
       "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
       "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
@@ -923,50 +973,6 @@
       "source_color": "#9b59b6",
       "published": "2026-11-26T08:00:00+00:00",
       "summary": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
-      "tags": []
-    },
-    {
-      "id": "f765a4a4a41a5f9b80ca6ad039d683ee",
-      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-      "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-25T15:48:04+00:00",
-      "summary": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
-      "tags": []
-    },
-    {
-      "id": "f75bd5c111dd503fd0c048143a3c43bb",
-      "title": "It's a Bot World. We're Just Living in It",
-      "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-25T15:20:27+00:00",
-      "summary": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-      "tags": []
-    },
-    {
-      "id": "21b811c730202f12ea97ada3d9103970",
-      "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-      "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-11-25T15:00:00+00:00",
-      "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-      "tags": []
-    },
-    {
-      "id": "d4ba949bbfe1b141be7f73bdbe90b9ad",
-      "title": "Tracking Incidents of Hacking Using AI Tools",
-      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "source": "Schneier on Security",
-      "source_category": "analysis",
-      "source_color": "#2ecc71",
-      "published": "2026-11-25T12:07:21+00:00",
-      "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
       "tags": []
     },
     {
