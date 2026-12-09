@@ -1,42 +1,580 @@
 {
-  "last_updated": "2026-12-08T19:20:18.950358+00:00",
-  "item_count": 95,
+  "last_updated": "2026-12-09T22:07:25.804804+00:00",
+  "item_count": 94,
   "failed_sources": [],
   "items": [
     {
-      "id": "c058c3f6555809a6e12f722d9f88dd8b",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "id": "a9a47f7e299042568f8d4f25075513ee",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T21:29:44+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "5df19691be94c2f7efe5e5895f980bcf",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T21:16:45+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "81a72390bc435d634b721a5472108713",
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-09T21:14:07+00:00",
+      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+      "tags": []
+    },
+    {
+      "id": "1833efd12cd91078ec8092189046ed76",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T21:12:15+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "2391b25c107f8885f262b3d7d2923737",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T21:04:49+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "05c6b67e08d86e5b7868f1beefa61fe2",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T21:02:22+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "e2e63491114f581d3fecceb0d6717e23",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
       "source": "Bleeping Computer",
       "source_category": "news",
       "source_color": "#4a9eff",
-      "published": "2026-12-08T19:03:53+00:00",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "published": "2026-12-09T20:57:15+00:00",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "4673455fc57fd14f371ff5976708e7f5",
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T20:56:23+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "6f0e5ada03871113235ccb511f208702",
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T20:34:25+00:00",
+      "summary": "Comments",
       "tags": [
         "0DAY",
         "PATCH"
       ]
     },
     {
-      "id": "49276a941a07003997768e7f49ad81c4",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T18:55:03+00:00",
-      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+      "id": "49528a488bff5a06e323d8b8db3b456c",
+      "title": "Plants That Live Off Fungi",
+      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T20:29:36+00:00",
+      "summary": "Comments",
       "tags": []
     },
     {
-      "id": "cb934303b8ab386607b66135620bd839",
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "id": "b3f9b39c46e2a219de09eeb5efa66ac0",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
       "source": "Bleeping Computer",
       "source_category": "news",
       "source_color": "#4a9eff",
-      "published": "2026-12-08T18:41:02+00:00",
-      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+      "published": "2026-12-09T20:11:08+00:00",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "efad02d0206a6db3022a7e028d3728ce",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T19:55:07+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "a688f8d8fce07ec6b761f9bec3abff2d",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T19:05:35+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9dc12a29a5ccefafbed7cb8477e707dd",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T18:43:50+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "eabda8eaf58ed6014f265933b463b8fe",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T18:24:12+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "a0f61ee885ef0e334070f2d4008c3003",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T18:22:51+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "e747cea43a95d4d31458088d493686cd",
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-09T18:20:17+00:00",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "877bc2460f5345970961ca00809be2fd",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T18:16:47+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "e27da695f9928b0e240f081228ff297c",
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33594",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-09T18:12:08+00:00",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF) Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server only accepts requests that come through it. By origin, I mean the server that actually hosts the site. Anything …",
+      "tags": []
+    },
+    {
+      "id": "f4ba042af79f21177abc1208c35ca149",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T17:01:47+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "f9be895e5648d7da792089a9a065a123",
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-09T16:58:35+00:00",
+      "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+      "tags": []
+    },
+    {
+      "id": "c9b943a996c22d1a7d26f45287cc222f",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T15:52:58+00:00",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "tags": [
+        "CVE"
+      ]
+    },
+    {
+      "id": "9e1ad940ba8fef0192c64cc38c54f540",
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-09T15:41:45+00:00",
+      "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+      "tags": []
+    },
+    {
+      "id": "ea9cbfbc8e89d6689363ad7ddd138e0e",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T15:01:11+00:00",
+      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "99d77236b46f29ff7cf6ac648edd47e3",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T14:59:58+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "b49738ed1c780af23eb74bda73552073",
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T13:57:57+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "0207090bbfe69e9bec5e4f37996d8aeb",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T13:21:22+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "0cdc2964aea56ac1688515c7a9afd7bd",
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T12:34:13+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "a52647969cb5e50d211c93f3a29cd85f",
+      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "source": "Schneier on Security",
+      "source_category": "analysis",
+      "source_color": "#2ecc71",
+      "published": "2026-12-09T12:03:32+00:00",
+      "summary": "This essay originally appeared in The Guardian . It s been a crazy week for cryptography and AI. For those who aren t following the details, cryptography is the complex mathematics of modern secret codes. It s what lets us do email, banking and other transactions knowing our messages won t be intercepted in transit. Getting that math right underpin…",
+      "tags": []
+    },
+    {
+      "id": "5b94473731e6f95dd31afdfd2c0502fc",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T11:56:28+00:00",
+      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "b993853d8a23fb02160f0fd432653c99",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T11:00:00+00:00",
+      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "tags": [
+        "RANSOMWARE"
+      ]
+    },
+    {
+      "id": "1c35d7a2623ce3eda68addfda480b3a9",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T10:50:25+00:00",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "8bdcfe3bb97368ee455fa5e012a00923",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T10:29:58+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "1dcd150200dec0715d115c5f6ed1cf33",
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T09:44:22+00:00",
+      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "fd4484428786074b5df83a6352b3520b",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T09:00:37+00:00",
+      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+      "tags": [
+        "CVE",
+        "BREACH"
+      ]
+    },
+    {
+      "id": "4fce46df7995d32d4786491799512f7d",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-09T08:25:38+00:00",
+      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "af46503cf803da9ea1c6647fa20543dd",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T05:08:06+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "b44c1a775965ef2f90015596238cd755",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-09T03:30:24+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9246078ce5b2d3c8d1947b42afd7a881",
+      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "url": "https://isc.sans.edu/diary/rss/33590",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-09T02:00:02+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "37ded454dcce4d3bc7bea097ace810db",
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-09T02:00:00+00:00",
+      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "b13bd65b5540b57f1ffc3d182fdfc4fb",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-08T22:56:57+00:00",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "5d0a0069811b02e1791f48f56ee6331d",
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-08T22:35:06+00:00",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
+      "tags": [
+        "0DAY",
+        "PATCH"
+      ]
+    },
+    {
+      "id": "3eb7286c38de21ff4e0882bc699277c9",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-08T22:26:09+00:00",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "tags": []
+    },
+    {
+      "id": "2534f2b28cb6570bb44e5b4a662e9ed5",
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-08T22:19:54+00:00",
+      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "9fb13c3a3ee638d76eba50dd1b174ad5",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-08T21:55:55+00:00",
+      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "tags": []
+    },
+    {
+      "id": "94faecb15951d33107b4c88cd37e582c",
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-08T21:38:32+00:00",
+      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+      "tags": []
+    },
+    {
+      "id": "f52c1fc5777fac36f798889e3f8b317a",
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-08T21:19:05+00:00",
+      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+      "tags": []
+    },
+    {
+      "id": "395914c85a1cfdade2cd77107910ffc7",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-08T20:55:48+00:00",
+      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "tags": []
+    },
+    {
+      "id": "7648f9f60c7bab2d9637606e195193a2",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-08T19:55:16+00:00",
+      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
       "tags": [
         "PATCH"
       ]
@@ -53,103 +591,13 @@
       "tags": []
     },
     {
-      "id": "512d26b4844e977662bd768141ff5ccc",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "id": "21eaccd89ab5564486fa11765ab99e0b",
+      "title": "Solving the K8s-1M Problem",
+      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-08T18:09:27+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "f5cfad3b81c399e7dddd11e745ee4559",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T17:50:55+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "379d22b52c3efa9c4002314b0c8cefd0",
-      "title": "Frank Miller, Comic Book Titan, Dies at 69",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T17:15:28+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "ff3d671b2afcac863929971a9c2b0169",
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T17:03:55+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "cd91faae6209e4a6bbd0863df7e8e497",
-      "title": "State of AI 2026 by OpenRouter",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T17:00:16+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "324276896c48962bced7604792b9c0cc",
-      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T16:59:41+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "8688276503a4370391a12e2697090783",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T16:41:24+00:00",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "cd831b4c20c4188ca47fccce96ebc3a6",
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T16:36:12+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "b8fdc4cfa308b5eec4e2aa2bc2af4157",
-      "title": "The Singularity",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T16:16:49+00:00",
+      "published": "2026-12-08T15:59:14+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -165,125 +613,6 @@
       "tags": []
     },
     {
-      "id": "b77ccf799424bbf1c008ebb42e08fba7",
-      "title": "Australia Post hacked, data of 5M customers accessed",
-      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T15:15:31+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "b69b316a1bc39ee0a7b07358e5f8cea8",
-      "title": "Updates to R2 Pricing in 2027",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T15:11:58+00:00",
-      "summary": "Comments",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "e16563d6e7f33a3b55bcbc1ff9cfb38c",
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T15:01:11+00:00",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-      "tags": [
-        "0DAY",
-        "PATCH"
-      ]
-    },
-    {
-      "id": "f724d9ea3451d2036ce79ad916fa32a3",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T14:48:53+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "4f9a8e5b0af024415e653317c1927cc9",
-      "title": "Ask HN: I'm Burned Out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T14:25:02+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "60b63fdab15033466fcc025efe399612",
-      "title": "Every infra tool eventually hosts a Minecraft server",
-      "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T14:01:33+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "ed887525d2ce96c065f19fab98e2b419",
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T12:57:15+00:00",
-      "summary": "Comments",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "43221224f792d3817a7b7ff0dcaac738",
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://superspl.at/scene/5a0f9818",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T12:47:49+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "889c1526edb06fc936704e5735e6a681",
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T12:47:36+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "bf551124e482a211432cbea03a02eb78",
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T12:29:24+00:00",
-      "summary": "Comments",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
       "id": "225a87039ea6f212ff101f029d73b0c2",
       "title": "What Apple Knows About Its Users",
       "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
@@ -292,87 +621,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-08T12:07:27+00:00",
       "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by…",
-      "tags": []
-    },
-    {
-      "id": "f67884e250c935670bd4efbf2ece634c",
-      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
-      "url": "https://questdb.com/careers/core-database-engineer/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T12:02:17+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "25efb5755b91ebead9e145d0943e4684",
-      "title": "Local LLM Development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T11:43:29+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "1368359281ec3ae90f4fc13d6bd57469",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T11:35:20+00:00",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-      "tags": []
-    },
-    {
-      "id": "d359eb2d0efed1ac7c99456617111315",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T09:57:06+00:00",
-      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "4612f2e17f6a01588f52d00ac163c1d5",
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T08:38:40+00:00",
-      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "a6c21346dedb3eb70ee5395ac32646c5",
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-08T08:17:34+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "74d395b9530916db98f2edeec5115f95",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T07:36:09+00:00",
-      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
       "tags": []
     },
     {
@@ -387,17 +635,6 @@
       "tags": []
     },
     {
-      "id": "12a332cf15eb81dec44fa74ddf683b38",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-08T01:25:53+00:00",
-      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-      "tags": []
-    },
-    {
       "id": "18b4f0a54813ef38c7a14a6546ebae8a",
       "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
@@ -408,32 +645,6 @@
       "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
       "tags": [
         "PATCH"
-      ]
-    },
-    {
-      "id": "f2b495eb9500e3aff2a119b3a8e12905",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-07T22:32:02+00:00",
-      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "259edb0e4d2bf773385a0faeea078127",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-07T22:15:18+00:00",
-      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "tags": [
-        "BREACH"
       ]
     },
     {
@@ -459,28 +670,6 @@
       "tags": []
     },
     {
-      "id": "507fbcf457f25fe206edbe7d23030608",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-07T21:06:26+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "acd168b4e8ed9b9f3285556d660448c8",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-07T20:30:40+00:00",
-      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-      "tags": []
-    },
-    {
       "id": "0e9750800e943dc2ea439466930539d9",
       "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
       "url": "https://isc.sans.edu/diary/rss/33582",
@@ -490,30 +679,6 @@
       "published": "2026-12-07T20:05:35+00:00",
       "summary": "If you&&#x23 x26 &#x23 39 ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.",
       "tags": []
-    },
-    {
-      "id": "aaf68c1ba6e3b6ee210db35612e6f953",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-07T18:46:09+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "5101bc930a2f9a2b3900dd2965c1d26f",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-07T18:25:28+00:00",
-      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "tags": [
-        "BREACH"
-      ]
     },
     {
       "id": "b164e48c4c5a4b29bcd9df74c0d77da7",
@@ -539,17 +704,6 @@
         "0DAY",
         "PATCH"
       ]
-    },
-    {
-      "id": "312a47d14c0d11c42edba9e32942c2f6",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-07T15:00:10+00:00",
-      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-      "tags": []
     },
     {
       "id": "58e61b4783c908b418d083d6c26e8d68",
@@ -587,13 +741,24 @@
       "tags": []
     },
     {
-      "id": "060aa26497ba15aaa5cd792be1141c0c",
-      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
-      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "id": "55cbaaa3aa2e522df2b2c0a42891e7fb",
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-05T23:57:52+00:00",
+      "published": "2026-12-06T03:20:29+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "5552a2ca6677e01ea69f899224cc048b",
+      "title": "Understanding the VP ≠ VNP Proof",
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-05T15:42:57+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -620,17 +785,6 @@
       "tags": [
         "PATCH"
       ]
-    },
-    {
-      "id": "a015cb1cd6b59556a0c18d0fca8afa92",
-      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
-      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-04T19:08:07+00:00",
-      "summary": "Comments",
-      "tags": []
     },
     {
       "id": "03a63ae68087a1767c8d9b192e3c0d81",
@@ -711,28 +865,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-04T12:02:30+00:00",
       "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable sig…",
-      "tags": []
-    },
-    {
-      "id": "2e0056ae50bcddf6e4611c1c2ca35cac",
-      "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33574",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-04T02:30:12+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "tags": []
-    },
-    {
-      "id": "4953cbf028420d1feeda22ab117456b0",
-      "title": "'Yes ': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-03T22:54:45+00:00",
-      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that the ISC provides.",
       "tags": []
     },
     {
@@ -828,52 +960,6 @@
       "tags": []
     },
     {
-      "id": "f6e9476605da77031565c7375f69697b",
-      "title": "Guest Diary Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33546",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-03T03:17:01+00:00",
-      "summary": "#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor #x23 #x3b;39 #x3b;s Degree in Applied Cybersecurity (BACS) program #x5b;1 .",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "87e164e9d19772a7e794225ae4e97920",
-      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33572",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-03T02:00:03+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "tags": []
-    },
-    {
-      "id": "68b22114f4a5dcdece79f74a8814947f",
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-02T21:57:23+00:00",
-      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-      "tags": []
-    },
-    {
-      "id": "7738bb422535d1fe430d439a26e5e250",
-      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-02T20:53:15+00:00",
-      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-      "tags": []
-    },
-    {
       "id": "5ab87fbfce9cd7250016ec88540f1ea7",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
@@ -887,28 +973,6 @@
       ]
     },
     {
-      "id": "df0fa1f00ce66b18ffc84e3ed436084b",
-      "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-02T14:46:10+00:00",
-      "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-      "tags": []
-    },
-    {
-      "id": "e2bc212cf79cac719d6ed473eec3c7e5",
-      "title": "System Settings and its last mile problem",
-      "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-02T14:00:16+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "270d585fba6202c379bc3de296c9707a",
       "title": "Location Detection Using Quantum Mechanics",
       "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
@@ -917,50 +981,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-02T12:04:37+00:00",
       "summary": "Totally impractical, but interesting : Here s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn t a phishing scam. You and a trusted second party are the verifiers, whereas whoever made the call is the prover. Each verifier sends random bits to…",
-      "tags": []
-    },
-    {
-      "id": "2ce6e9a62bd0d1f3b04407ab17e83f82",
-      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-02T07:00:00+00:00",
-      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-      "tags": []
-    },
-    {
-      "id": "0f8730e5a547188bb0ef6e87eb1947a5",
-      "title": "Canada Spots AI Threats to Government Networks",
-      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-01T21:33:10+00:00",
-      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-      "tags": []
-    },
-    {
-      "id": "43e72928a3abeb4d68566ed0488d69de",
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-01T21:09:18+00:00",
-      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "tags": []
-    },
-    {
-      "id": "ea240d45f001c362abe9da1ec44bdabf",
-      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-01T15:42:30+00:00",
-      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
       "tags": []
     },
     {
@@ -983,17 +1003,6 @@
       "source_color": "#2ecc71",
       "published": "2026-11-30T17:45:16+00:00",
       "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to…",
-      "tags": []
-    },
-    {
-      "id": "49fc8f56df35d218d1e0ed52e629ed2b",
-      "title": "Reclaiming AI for the Public Good",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "source": "Schneier on Security",
-      "source_category": "analysis",
-      "source_color": "#2ecc71",
-      "published": "2026-11-30T12:03:29+00:00",
-      "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It …",
       "tags": []
     },
     {
@@ -1091,19 +1100,6 @@
       "source_color": "#ff6b35",
       "published": "2026-10-19T13:48:56+00:00",
       "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executive…",
-      "tags": [
-        "RANSOMWARE"
-      ]
-    },
-    {
-      "id": "6f44ed419e952c177d32655b90745071",
-      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-      "url": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-      "source": "KrebsOnSecurity",
-      "source_category": "threat-intel",
-      "source_color": "#ff6b35",
-      "published": "2026-10-14T14:22:49+00:00",
-      "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
       "tags": [
         "RANSOMWARE"
       ]
