@@ -1,27 +1,264 @@
 {
-  "last_updated": "2026-12-12T00:12:46.627744+00:00",
+  "last_updated": "2026-12-12T22:55:56.462051+00:00",
   "item_count": 95,
   "failed_sources": [],
   "items": [
     {
-      "id": "9c7a5a0cabf276aae935bf60a08746e4",
-      "title": "Cosmopolitan v5.0",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "id": "691df3b58d1aeda11346a0934a4b36d3",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-11T23:10:41+00:00",
+      "published": "2026-12-12T21:44:48+00:00",
       "summary": "Comments",
       "tags": []
     },
     {
-      "id": "5777dd8f38e36cd3b58c19b9b1aba510",
-      "title": "PostHog got attacked and what we're doing about it",
-      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "id": "1414f8669668925277cd83d3579f5c5d",
+      "title": "Ask HN: How unsafe are old devices?",
+      "url": "https://news.ycombinator.com/item?id=50869932",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-11T22:46:00+00:00",
+      "published": "2026-12-12T21:36:41+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "62b232509f5c063c74f14419df7baeec",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T21:35:37+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "7a9dc5d56bb0a784eb4e0d5b30525b13",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T21:13:04+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "5d7b77cd062a5ad629dd573a8de0f00a",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T20:19:27+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "8049dd94506facf540ac27e13b61790d",
+      "title": "Deconstructing Creativity [pdf]",
+      "url": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T20:03:57+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "b28f17071a31f6f1f2a4127dff99dbcc",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T18:35:46+00:00",
+      "summary": "Comments",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "f84f69731a6822b9ae1352bba5518fe2",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T18:11:14+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "3971863660f1e82086ec05cee33d47b7",
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T17:52:08+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "2810d5defa613777988000347826c425",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-12T17:50:56+00:00",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "eb7975bf8e1644ee460e87c4f21910ef",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T17:42:47+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "df0cc1befcdef67672bef8c43d2f6890",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T17:04:55+00:00",
+      "summary": "Comments",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "702b781cfe14f4d2e9b7e66af24f451d",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T17:02:50+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "91382e24e61c9be2feeda98cbaacd98c",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-12T15:16:54+00:00",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "tags": []
+    },
+    {
+      "id": "cacd2c21d75ffabb8cf38f3f367fa730",
+      "title": "Where we live, and where we don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T15:10:30+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "b84db4f755f4b2a3448cb2f802ec5f24",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T14:46:13+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "39bdca60f582d13c28e3da953487914f",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T14:19:14+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "3ef022ed410e8c50dc3e4dd64d689d49",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-12T14:10:19+00:00",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "tags": []
+    },
+    {
+      "id": "b53747e8c119e2af5dd6eed07d7a0c7d",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T10:35:10+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "8a424e9319e60e1eb79505a30e640a08",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T06:23:05+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "319ed7a1d3938541018351b9921042cf",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T06:09:21+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "69cc883ba1e433669877d44e6a428528",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T01:44:48+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "ed25701b4ffe6597f96260e8a7f94388",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-12T01:09:04+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -34,39 +271,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-11T22:06:33+00:00",
       "summary": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven t covered. Blog moderation policy.",
-      "tags": []
-    },
-    {
-      "id": "73988a4cfa064e79154b27e8d592b84d",
-      "title": "Detecting unreported random number generation in scientific papers",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T21:40:53+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "74e28b346d30369fa60a0988f0eda410",
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T21:32:56+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "4ae00d690e54582cb82e365597b7a257",
-      "title": "A kind thing more people should do",
-      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T21:23:24+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -83,28 +287,6 @@
       ]
     },
     {
-      "id": "650d55afcd98fc9a08e4c16c0a9f8cca",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T21:12:51+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "1123ebff4fa3490442bcbedae52c0a74",
-      "title": "IBM banning communications about HashiCorp incident",
-      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T20:17:24+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "d772e887d9ac119980ef18692218f72a",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -116,17 +298,6 @@
       "tags": [
         "BREACH"
       ]
-    },
-    {
-      "id": "dac49c4471a177ae7dbba04075af9f52",
-      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
-      "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T19:56:12+00:00",
-      "summary": "Comments",
-      "tags": []
     },
     {
       "id": "f18ea9eaab4626ef9265c670c5ceea22",
@@ -148,28 +319,6 @@
       "source_color": "#e74c3c",
       "published": "2026-12-11T18:57:58+00:00",
       "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.",
-      "tags": []
-    },
-    {
-      "id": "fd7434ecb008aa739f9bf77d035626cc",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T18:57:48+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "0f258f4745a54ddea726b2fd06009d54",
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T18:53:40+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -197,17 +346,6 @@
       "tags": []
     },
     {
-      "id": "c51b50edacc756bf1af4467e9d9c3845",
-      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T18:23:01+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "e84ac3a2f79f4eb23800eda88a7bd8cc",
       "title": "Czech government shuts down IT systems to contain cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
@@ -216,30 +354,6 @@
       "source_color": "#4a9eff",
       "published": "2026-12-11T18:20:25+00:00",
       "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "tags": []
-    },
-    {
-      "id": "a2c693dc51497051f065928ac209d2d2",
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T18:09:45+00:00",
-      "summary": "Comments",
-      "tags": [
-        "0DAY"
-      ]
-    },
-    {
-      "id": "a13682bda2e95e7d9aa95f35c6952170",
-      "title": "Crush v1.0",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T18:05:42+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -256,17 +370,6 @@
       ]
     },
     {
-      "id": "13d7a4bf851feacec32c9f6c3e486440",
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T17:42:32+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "488cca9cba1990e0142b2f23d7929139",
       "title": "FL Studio tells users 'please update' to fix code execution flaw",
       "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
@@ -280,13 +383,13 @@
       ]
     },
     {
-      "id": "320a41a2e6313b175a1a12d070d3be17",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
+      "id": "d5d0d3c4cd82cddec09b26fe3593c09f",
+      "title": "Sony's Camera BootROM Backdoor",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-11T17:12:56+00:00",
+      "published": "2026-12-11T17:10:24+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -304,13 +407,13 @@
       ]
     },
     {
-      "id": "e396697d34d1fcad68299d5a4ac9dbfb",
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
+      "id": "b1a2208401b3a177af11a4f9790775e3",
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-11T15:57:15+00:00",
+      "published": "2026-12-11T15:49:40+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -323,28 +426,6 @@
       "source_color": "#4a9eff",
       "published": "2026-12-11T15:01:11+00:00",
       "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-      "tags": []
-    },
-    {
-      "id": "c370af8af7133c1999d622a7ba13f4c0",
-      "title": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T14:57:28+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "3ae8ec325fcc3f36af0a5ef2d7070108",
-      "title": "A Statement from Cryptography Researchers",
-      "url": "https://cryptography-letter.ai",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T13:13:34+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -370,17 +451,6 @@
       "tags": [
         "CVE"
       ]
-    },
-    {
-      "id": "69264039ebe00258eacce8a3aa6637ec",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T12:28:05+00:00",
-      "summary": "Comments",
-      "tags": []
     },
     {
       "id": "1f849efb74f1631329818eb1711a7c54",
@@ -433,17 +503,6 @@
       ]
     },
     {
-      "id": "7606602a84a10e8270c952ced3d85ea6",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T08:57:01+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "15ba4933cd0f04b1bdbeb5e10da9f69a",
       "title": "Microsoft confirms Windows Hello issues after December updates",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
@@ -455,17 +514,6 @@
       "tags": [
         "PATCH"
       ]
-    },
-    {
-      "id": "b3996e9d59f45090c2071cd3faabb0c7",
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-11T08:17:03+00:00",
-      "summary": "Comments",
-      "tags": []
     },
     {
       "id": "b50749f2f7ae5fc3f272188ea82cce44",
@@ -519,17 +567,6 @@
       ]
     },
     {
-      "id": "faf5a05efbd85a10ae721f4ca155566e",
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-10T22:37:40+00:00",
-      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-      "tags": []
-    },
-    {
       "id": "2911a15c872f822f00fd7f4a21fd2967",
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
@@ -538,17 +575,6 @@
       "source_color": "#9b59b6",
       "published": "2026-12-10T21:43:49+00:00",
       "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-      "tags": []
-    },
-    {
-      "id": "d0dc30551a5fd1cab8a49c46858add01",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-10T21:38:10+00:00",
-      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
       "tags": []
     },
     {
@@ -577,20 +603,6 @@
       ]
     },
     {
-      "id": "159d1687c0ee1a8dab886ea8994cdef3",
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-10T20:18:19+00:00",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "tags": [
-        "0DAY",
-        "PATCH"
-      ]
-    },
-    {
       "id": "e14e3ace748b1e20f65d268836adf6be",
       "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
       "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
@@ -599,6 +611,17 @@
       "source_color": "#9b59b6",
       "published": "2026-12-10T19:38:50+00:00",
       "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+      "tags": []
+    },
+    {
+      "id": "8d5e54cb18e6e31696ef56b6965caed7",
+      "title": "A Brain Tumor Patient's Journey",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-10T19:07:16+00:00",
+      "summary": "Comments",
       "tags": []
     },
     {
@@ -615,13 +638,13 @@
       ]
     },
     {
-      "id": "ffe9587fa52c8f9c652b985613329bdf",
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "id": "28de1c0f390bd7b4fd2c79cca7c00a8b",
+      "title": "The First Tandy Business Computer",
+      "url": "https://tandy10.com/",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-10T14:04:33+00:00",
+      "published": "2026-12-10T14:14:56+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -634,17 +657,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-10T12:03:43+00:00",
       "summary": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we ve seen data as a valuable asset in a bankruptcy proceeding.",
-      "tags": []
-    },
-    {
-      "id": "b02bf4244ee5f4501352252457d783c8",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-10T11:40:19+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -860,13 +872,13 @@
       "tags": []
     },
     {
-      "id": "25952d46da1840e07662dbfc65011420",
-      "title": "France's first electronic instrument library to open in Saint-Denis",
-      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+      "id": "4edfd73f235e27d49e15adaeedd00768",
+      "title": "Interoperable Context",
+      "url": "https://interoperable-context.org/en/letter",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-08T10:53:37+00:00",
+      "published": "2026-12-08T11:00:19+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -931,17 +943,6 @@
       "tags": [
         "BREACH"
       ]
-    },
-    {
-      "id": "f98a718c368ab73916b03420ecf17952",
-      "title": "My bike was stolen. I tracked it down and got it back",
-      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-06T22:56:38+00:00",
-      "summary": "Comments",
-      "tags": []
     },
     {
       "id": "ed84e53885a7024b8e819bf3a2d04c39",
