@@ -1,28 +1,396 @@
 {
-  "last_updated": "2026-12-16T17:48:16.516379+00:00",
-  "item_count": 94,
+  "last_updated": "2026-12-17T13:59:27.912998+00:00",
+  "item_count": 95,
   "failed_sources": [],
   "items": [
     {
-      "id": "cb228f25eabee222775694a36fb2386e",
-      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-      "url": "https://www.workatastartup.com/jobs/130698",
+      "id": "1ef3eed7bdc67932715c02ec1fa9a7d0",
+      "title": "Thailand to charge $13 entry fee",
+      "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-16T17:00:27+00:00",
+      "published": "2026-12-17T13:44:38+00:00",
       "summary": "Comments",
       "tags": []
     },
     {
-      "id": "a313d68f6fd8f284ef1c50cbfacd9ddb",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "id": "a9b1681c1fc3c371096b9524ede6b4e6",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-17T13:24:48+00:00",
+      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "132ffa3c0ab72bf0805b50bf23e63a6b",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-17T12:21:42+00:00",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "52682a9d59f90b416570dbca0e15a40e",
+      "title": "New Cryptanalytic Results Against ECC",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "source": "Schneier on Security",
+      "source_category": "analysis",
+      "source_color": "#2ecc71",
+      "published": "2026-12-17T12:06:30+00:00",
+      "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek s comments : If this holds this is a huge result. The constant factor in Zhang s attack from yesterday was sqrt(12), and at t…",
+      "tags": []
+    },
+    {
+      "id": "0d2e864d0808a823ca4d2b96c32631db",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins Guest Diary , (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-17T11:41:08+00:00",
+      "summary": "This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program",
+      "tags": []
+    },
+    {
+      "id": "0d66eb8bce6b1e17b0b98239a86af0f3",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-16T16:53:55+00:00",
+      "published": "2026-12-17T11:25:20+00:00",
       "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "46c289445ad99d0197815b6565cb1c11",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-17T11:19:46+00:00",
+      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "d8064bf9e42383a3065c990b0fb592d4",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "url": "https://news.ycombinator.com/item?id=50933620",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-17T10:19:50+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "2aa7b8d5100dc846584a601b064e88d6",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-17T10:00:00+00:00",
+      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "tags": []
+    },
+    {
+      "id": "75dad829bd0bc00791858037c32f6225",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-17T09:18:12+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "17a1ab5b4ef3dcd09e17b9af07da4073",
+      "title": "The case of the bug that caused network cards to catch fire",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-17T08:25:49+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "41990232c1c26989dfc80d2f83d04fe9",
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-17T06:00:00+00:00",
+      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+      "tags": []
+    },
+    {
+      "id": "5daa0f05fbf62ad9d4583b15fd0efba2",
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33634",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-17T02:55:12+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "7752fb865a66fe3e7f875a1a14489b35",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-17T01:49:38+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "167d5ea55f62bdd117fa2fa59cf1a29e",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-17T01:34:34+00:00",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "245d48cc5a439f54c721b3784b016c20",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-17T01:12:08+00:00",
+      "summary": "Comments",
+      "tags": [
+        "PATCH"
+      ]
+    },
+    {
+      "id": "df70da0708d9b9cb0013dcc98aacbe47",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-17T00:04:32+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "de63307388c6d919f67304fa84254cfd",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T23:44:46+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "dd5774e867c9e0158c3f35d724853fa5",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T23:02:25+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "c4881e5011e07a2d7e3bf83b5dd589da",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-16T22:32:21+00:00",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "1418438d31fb59a4695d59db83dd0460",
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-16T22:23:17+00:00",
+      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+      "tags": []
+    },
+    {
+      "id": "b33e98cbfd7fdaa1cf5ecac58358f261",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T22:05:48+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "881a4ab44bd2b3fcf6bc5613f6e6473f",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-16T21:37:40+00:00",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "4778ce516ddc7f9c199d413eb126e488",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-16T20:46:03+00:00",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "tags": []
+    },
+    {
+      "id": "8515a99d3759f166512c6bd2d39de3f1",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-16T20:42:34+00:00",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "tags": []
+    },
+    {
+      "id": "fe71eaa6a700f1f84d7f9f3c1e481e31",
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-16T20:38:20+00:00",
+      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+      "tags": []
+    },
+    {
+      "id": "9067184443066606628a8723df28d207",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T20:07:25+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "e63dee1aba8203da5dcb2310455d0983",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T19:58:25+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9167d291ce785554c5d6cc45821ffea2",
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T19:56:01+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9e87a4bddf158730c0e6de83ebc16ace",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T19:19:40+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "96f9faac73d6793a96e32e9e3b79a922",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-16T19:04:36+00:00",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "tags": []
+    },
+    {
+      "id": "d62ece714daa5d114ca3469ebee9e63e",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T18:58:40+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "ef5451aa1ec4dfd966f5cff8d61a9aeb",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-16T18:45:47+00:00",
+      "summary": "Comments",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "5b38e5ff9f866e4a0e9332e39583a5b7",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-16T18:15:05+00:00",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
       "tags": []
     },
     {
@@ -39,57 +407,13 @@
       ]
     },
     {
-      "id": "a76f31395f4db49532ce7fb886e8512c",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T16:24:50+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "2df2948aa289e7d8a7efa95a0d8d99d6",
-      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
       "published": "2026-12-16T16:23:17+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "6dc81d13d884a8253e8dc47a844ef4e0",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T16:22:03+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "cc6d3e1dfc0dcb150be59caccdd5ec8a",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T16:03:28+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "35ca0e286617804af44e708edd4353b3",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T15:54:59+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -173,28 +497,6 @@
       "tags": []
     },
     {
-      "id": "99c23bb5cbb772ce1eb40517bbb6e5ea",
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T14:01:47+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "dd269409398d49444967a1153aae6929",
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T13:05:07+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "748fac9e5a04910e86f4b5e884aaf651",
       "title": "Webinar: How browser-based attacks bypass traditional security defenses",
       "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
@@ -217,91 +519,6 @@
       "tags": []
     },
     {
-      "id": "f5a31d7abc85abbb27e466ccbfb28f29",
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T12:02:30+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "f13960a022f02485e4c91676523f29cc",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-16T10:54:04+00:00",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "28ca03b7dcf0b50030cde2a414d23379",
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T10:19:51+00:00",
-      "summary": "Comments",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "2390c3a0c726fd9fc801d924fba7e35e",
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T10:14:21+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "5dfbc93e6f0eaae2491f443f99e495ba",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-16T09:34:00+00:00",
-      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "tags": []
-    },
-    {
-      "id": "9508ea2363b5f58a439cd01fea94e2a6",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-16T08:29:14+00:00",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "tags": [
-        "RANSOMWARE"
-      ]
-    },
-    {
-      "id": "960197eb63e72b49091655445b274317",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-16T07:19:18+00:00",
-      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
       "id": "d4743c048b5b4cb06576cb814f2000ee",
       "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
       "url": "https://isc.sans.edu/diary/rss/33630",
@@ -313,26 +530,17 @@
       "tags": []
     },
     {
-      "id": "a49829347296e86d464522940b02eb56",
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T03:48:24+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "5158dc350151547e1ba4f6b148aadd08",
-      "title": "AI attack tools are making margin calls on tech debt",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T03:26:39+00:00",
-      "summary": "Comments",
-      "tags": []
+      "source": "KrebsOnSecurity",
+      "source_category": "threat-intel",
+      "source_color": "#ff6b35",
+      "published": "2026-12-16T03:00:29+00:00",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not …",
+      "tags": [
+        "BREACH"
+      ]
     },
     {
       "id": "972084aa3e86a12f72cb9d56adc57c73",
@@ -343,17 +551,6 @@
       "source_color": "#9b59b6",
       "published": "2026-12-16T01:00:00+00:00",
       "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-      "tags": []
-    },
-    {
-      "id": "9095f81372ec9b5321ed2acb3b3611dd",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-16T00:26:59+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -388,18 +585,7 @@
       "source_category": "news",
       "source_color": "#9b59b6",
       "published": "2026-12-15T22:23:42+00:00",
-      "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
-      "tags": []
-    },
-    {
-      "id": "217cf31cfb1bfab056afaa11482e9b86",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-15T22:07:20+00:00",
-      "summary": "Comments",
+      "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
       "tags": []
     },
     {
@@ -425,54 +611,6 @@
       "tags": []
     },
     {
-      "id": "8d869379bbf0b667492fc46a17742dc9",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-15T20:53:52+00:00",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "353bbaa67e141a50c6e7987715ae320c",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-15T20:48:44+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "f28e2d82cf4985b85d2e1ca23aa5e505",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-15T20:00:03+00:00",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "tags": [
-        "PATCH"
-      ]
-    },
-    {
-      "id": "d44cc8c4a94e11a6bc03b5f825adf04c",
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-15T19:14:36+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "383a1379657b4d1e55c1371fc7c7c128",
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
@@ -484,51 +622,14 @@
       "tags": []
     },
     {
-      "id": "1dabd040ae3db31d8e5310a436815605",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-15T16:18:25+00:00",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "tags": []
-    },
-    {
-      "id": "8062e9f62bc360fcd1f5023872ae4767",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
+      "id": "5e488caeb6daec05baa7d2cb3e7c8a4f",
+      "title": "The Oldest Digital Signature (Hash-based signatures, part 1)",
+      "url": "https://upcoder.com/23/the-oldest-digital-signature/",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-15T16:03:32+00:00",
+      "published": "2026-12-15T14:01:56+00:00",
       "summary": "Comments",
-      "tags": [
-        "0DAY"
-      ]
-    },
-    {
-      "id": "f0a85fc24bf50b19033c2f192cbf090a",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-15T16:00:30+00:00",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "4e494ec550e03631282835e2188f87ea",
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-15T15:01:11+00:00",
-      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
       "tags": []
     },
     {
@@ -556,28 +657,26 @@
       "tags": []
     },
     {
-      "id": "689e0418233b5e5b455f795dee9631c2",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-15T11:14:19+00:00",
-      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "id": "72a869bf63b708f8c17b965af7af674a",
+      "title": "Bach and the Musical Möbius Strip",
+      "url": "https://plus.maths.org/topology-music-m-bius-strip",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-15T07:01:50+00:00",
+      "summary": "Comments",
       "tags": []
     },
     {
-      "id": "4213b308a6b948f3f6636d7af29d575b",
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-15T09:54:27+00:00",
-      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-      "tags": [
-        "PATCH"
-      ]
+      "id": "621ac6ed3f117d453cbdf6bf60b4290a",
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-15T04:20:48+00:00",
+      "summary": "Comments",
+      "tags": []
     },
     {
       "id": "6c99ba88d74fc9eb0b49e01bb02aa4a4",
@@ -635,28 +734,6 @@
       "tags": []
     },
     {
-      "id": "f9a13977474552256b61bd63437c6ee3",
-      "title": "The visual culture of eating spaghetti",
-      "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-14T14:58:04+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "735cabe19e862245273654c56b0e8465",
-      "title": "Wiki-numbers: Every number in English Wikipedia",
-      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-14T14:49:08+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "5c7de6d367cd72b1054bd9bc2c6a522d",
       "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
@@ -665,17 +742,6 @@
       "source_color": "#2ecc71",
       "published": "2026-12-14T12:04:40+00:00",
       "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the met…",
-      "tags": []
-    },
-    {
-      "id": "a4209288de6370e503e43b14ac09ea25",
-      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
-      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-14T10:22:52+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -701,6 +767,17 @@
       "tags": []
     },
     {
+      "id": "db131d7961d09ec45ed6d4e8513ba527",
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-13T15:43:51+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
       "id": "5f0be6a252929b6c8fd7213fc6a97903",
       "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
       "url": "https://isc.sans.edu/diary/rss/33618",
@@ -712,13 +789,13 @@
       "tags": []
     },
     {
-      "id": "357bcc4415dfbfb87967dc4526d4ab47",
-      "title": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "id": "f1b462baa41538ece80dc0c16c529be1",
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-13T07:04:43+00:00",
+      "published": "2026-12-12T15:31:38+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -745,17 +822,6 @@
       "tags": [
         "RANSOMWARE"
       ]
-    },
-    {
-      "id": "1df9eeedda85525c9201693f0dafa5b8",
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33616",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-11T18:57:58+00:00",
-      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.",
-      "tags": []
     },
     {
       "id": "5aa8b7b4f331683774e61b50cc294a25",
@@ -791,19 +857,6 @@
       "published": "2026-12-11T13:07:34+00:00",
       "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet…",
       "tags": []
-    },
-    {
-      "id": "1459beaf0397f8c78ada452001596bcb",
-      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33604",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-11T12:37:07+00:00",
-      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner 1 . The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by r…",
-      "tags": [
-        "CVE"
-      ]
     },
     {
       "id": "1f849efb74f1631329818eb1711a7c54",
@@ -922,17 +975,6 @@
       "tags": []
     },
     {
-      "id": "9e1ad940ba8fef0192c64cc38c54f540",
-      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-09T15:41:45+00:00",
-      "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-      "tags": []
-    },
-    {
       "id": "a52647969cb5e50d211c93f3a29cd85f",
       "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
       "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
@@ -942,19 +984,6 @@
       "published": "2026-12-09T12:03:32+00:00",
       "summary": "This essay originally appeared in The Guardian . It s been a crazy week for cryptography and AI. For those who aren t following the details, cryptography is the complex mathematics of modern secret codes. It s what lets us do email, banking and other transactions knowing our messages won t be intercepted in transit. Getting that math right underpin…",
       "tags": []
-    },
-    {
-      "id": "37ded454dcce4d3bc7bea097ace810db",
-      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-09T02:00:00+00:00",
-      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-      "tags": [
-        "BREACH"
-      ]
     },
     {
       "id": "6f0e5ada03871113235ccb511f208702",
@@ -971,20 +1000,6 @@
       ]
     },
     {
-      "id": "5d0a0069811b02e1791f48f56ee6331d",
-      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-08T22:35:06+00:00",
-      "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
-      "tags": [
-        "0DAY",
-        "PATCH"
-      ]
-    },
-    {
       "id": "225a87039ea6f212ff101f029d73b0c2",
       "title": "What Apple Knows About Its Users",
       "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
@@ -994,19 +1009,6 @@
       "published": "2026-12-08T12:07:27+00:00",
       "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by…",
       "tags": []
-    },
-    {
-      "id": "58e61b4783c908b418d083d6c26e8d68",
-      "title": "Privacy Violations in LLMs",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "source": "Schneier on Security",
-      "source_category": "analysis",
-      "source_color": "#2ecc71",
-      "published": "2026-12-07T12:03:20+00:00",
-      "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submi…",
-      "tags": [
-        "BREACH"
-      ]
     },
     {
       "id": "5ab87fbfce9cd7250016ec88540f1ea7",
