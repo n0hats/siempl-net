@@ -1,42 +1,438 @@
 {
-  "last_updated": "2026-12-22T14:48:57.334041+00:00",
+  "last_updated": "2026-12-23T14:40:14.972168+00:00",
   "item_count": 95,
   "failed_sources": [],
   "items": [
     {
-      "id": "d88e91ef56f732ae9a8b77ca698edc11",
-      "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
+      "id": "dcccdfe84823319f92765ba2e818dc43",
+      "title": "What Claude 3D Builds produces",
+      "url": "https://compilecad.com/claude-3d-builds",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-22T14:08:25+00:00",
+      "published": "2026-12-23T14:08:29+00:00",
       "summary": "Comments",
       "tags": []
     },
     {
-      "id": "79f86dab062128da02fc75f7373d2e1b",
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T13:38:26+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "50ef715aa06aff18926ecde927a54de4",
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "url": "https://lwn.net/Articles/1115634/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T13:37:05+00:00",
-      "summary": "Comments",
+      "id": "c08818ed0290646553a956e55df6ebb8",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-23T13:54:39+00:00",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
       "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "76f7493fededd6c38cf1b448419b075e",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T13:43:24+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "0b08303451f73205948de132978e8a2b",
+      "title": "The Great AI Freakout Is Coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T13:24:42+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "171808aa2c2f12cb8741707e42e52dbb",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T13:19:20+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "101b30713147e359a924afcf25d91bd8",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T13:18:34+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "1d6de643d65f95c0035e949a57e323ca",
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T12:58:14+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "64b8e926bd8edb197a590e44239237f0",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T12:36:47+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "de413e383ca64ab8cbfbc53b1ca24acc",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T12:33:51+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "7636a17c3daf924a6e08dfe04184bb30",
+      "title": "Building a Flying Whale",
+      "url": "https://uzupan.com/projects/flying-whale/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T12:14:13+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "54918e5e83fd54e59114e1d478b0ea00",
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "source": "Schneier on Security",
+      "source_category": "analysis",
+      "source_color": "#2ecc71",
+      "published": "2026-12-23T12:01:00+00:00",
+      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI mode…",
+      "tags": []
+    },
+    {
+      "id": "416e7d3c2a0a656e038d0acd49393199",
+      "title": "Show HN: Cubicles",
+      "url": "https://karimmaassen.com/cubicles/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T11:58:33+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "b95fc506facb554dd5ac636cbd449895",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T11:29:39+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9dfef9b7b886cf0eb3a5037a71e87cfc",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-23T10:40:05+00:00",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "4f73216b0cb156e14cf978f62e67b32e",
+      "title": "The PhD System in Mathematics",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T09:36:47+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "6e8ab6a735f189780dd3282b40089612",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-23T09:34:17+00:00",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "tags": [
+        "0DAY",
         "PATCH"
       ]
+    },
+    {
+      "id": "6f72ae8adaa2f3434d27dcfd1a015026",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T08:57:45+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "1099e780cb64761411b9be4dd0f659e3",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-23T08:30:49+00:00",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "tags": []
+    },
+    {
+      "id": "778533415a50fda5131005d8e52e97d3",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-23T08:24:03+00:00",
+      "summary": "Wireshark has a new feature: process metadata capture.",
+      "tags": []
+    },
+    {
+      "id": "1d0025bbe283ca371b86d706c0deea30",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T08:07:08+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "1914f69cabfecaced383471f930c94b8",
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T07:44:01+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9a027993f88383e4d3a6f60f4afa23cf",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T07:10:24+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "b163ef5e57aa5ab41bd785ca79c9fb66",
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T07:02:00+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9efaf2fab0eb278c64504d3cb173384c",
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T06:36:28+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "d23f58f569a3b2d6bb45c77a7a1b0e26",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T06:27:34+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "d6876f22ce70ce1137ad0cff076e68f2",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T04:44:21+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "9e53e0d5a652076c26aa82bfe0f1352e",
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "source": "SANS ISC",
+      "source_category": "threat-intel",
+      "source_color": "#e74c3c",
+      "published": "2026-12-23T02:00:02+00:00",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "tags": []
+    },
+    {
+      "id": "6addf266926ad3e3e1afd91a7efe1999",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-23T00:28:03+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "cde58866c80ded7b13c4d363e8a55336",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-22T22:32:06+00:00",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "d985d30d8ecc0c32938471d43d366f75",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-22T22:27:55+00:00",
+      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "4c3e3fc3920589ef9b5ec798446e83b2",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-22T22:02:33+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "1294ce065941d83082a177f80d6aee4f",
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-22T21:30:16+00:00",
+      "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+      "tags": []
+    },
+    {
+      "id": "e4617c611f4e2a530d06fdb1286da2b2",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-22T21:25:12+00:00",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "tags": [
+        "BREACH"
+      ]
+    },
+    {
+      "id": "d496457a1f6f2b03e4fa4af35eacf9fa",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-22T19:46:26+00:00",
+      "summary": "Comments",
+      "tags": []
+    },
+    {
+      "id": "827294da12e494f831e56db54f745b49",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "source": "Dark Reading",
+      "source_category": "news",
+      "source_color": "#9b59b6",
+      "published": "2026-12-22T19:22:06+00:00",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "tags": []
+    },
+    {
+      "id": "bc99b6a81a7a291bf6208315115dc1a2",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-22T18:50:58+00:00",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "tags": []
+    },
+    {
+      "id": "3b76ca9a8cf115f304c8d7e1b61a354b",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-22T16:32:08+00:00",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "tags": []
+    },
+    {
+      "id": "1104c16066ab1d6e066caf27442057a2",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "Bleeping Computer",
+      "source_category": "news",
+      "source_color": "#4a9eff",
+      "published": "2026-12-22T15:36:47+00:00",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "tags": []
     },
     {
       "id": "b125f95f6972c69871bafb869a8c6a02",
@@ -50,28 +446,6 @@
       "tags": []
     },
     {
-      "id": "b15b079c27fa92fdd34003715d8dad0e",
-      "title": "A Language Model Built by Hand",
-      "url": "https://www.vals.ai/research/hand-built-language-model",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T11:50:33+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "5569a1cd624aebffd5bffabbfd59d0b1",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T11:36:06+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "79e82c8346dd6c61d8edf622366eb8d9",
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
@@ -80,17 +454,6 @@
       "source_color": "#4a9eff",
       "published": "2026-12-22T11:11:31+00:00",
       "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "tags": []
-    },
-    {
-      "id": "9b8ee109350c12f12da19cf0e9935c24",
-      "title": "A Little Gift: Inboxctl",
-      "url": "https://xlii.space/eng/little-gift-inboxctl/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T10:27:33+00:00",
-      "summary": "Comments",
       "tags": []
     },
     {
@@ -108,28 +471,6 @@
       ]
     },
     {
-      "id": "2ddb016d79ef8f3b827ec31d6277af04",
-      "title": "Astra Refuses to Write Code",
-      "url": "https://news.ycombinator.com/item?id=51004152",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T09:46:26+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "d415af508b5b018b0f513cb4935667b9",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T09:36:14+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "470417aa69fd79077a1d5fb26ab43b66",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
@@ -143,39 +484,6 @@
       ]
     },
     {
-      "id": "142cd786e1c7618c9fab8e769e67e742",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T07:34:38+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "f399999731ee23e2c5b134ff76288e06",
-      "title": "Zotero 11",
-      "url": "https://www.zotero.org/blog/zotero-11/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T07:32:58+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "e04017a336fcd5d5149767c0ab4a91fe",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T07:21:28+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "481700b9ff679a10ab24f6c89092d1ce",
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices , (Tue, Dec 22nd)",
       "url": "https://isc.sans.edu/diary/rss/33648",
@@ -187,57 +495,13 @@
       "tags": []
     },
     {
-      "id": "fc237acb4e79f27c8dec16bbd45a5b15",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "id": "3c1082ef7e996d4be016125fc078b493",
+      "title": "Learn You Galois Fields for Great Good",
+      "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
       "source": "Hacker News",
       "source_category": "community",
       "source_color": "#ff6600",
-      "published": "2026-12-22T06:05:14+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "2a825a845e12dd9db312bfab021be566",
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T05:48:35+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "fdde76b22bedef06f8ee330b5c6d4f42",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T02:25:42+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "b8109e3f4bc374e1ee15930c838c7cb0",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T02:18:16+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "4f3bda3049c3d093a81db16c592b52ef",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T02:10:43+00:00",
+      "published": "2026-12-22T05:10:47+00:00",
       "summary": "Comments",
       "tags": []
     },
@@ -253,36 +517,14 @@
       "tags": []
     },
     {
-      "id": "43fee926fad23c1f4542ef09080b4297",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-22T00:09:39+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "a359df992d2224a26280843b3c0b16a5",
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-21T23:34:20+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "07d1ba636c2b604a1f4e4dc296c0a809",
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "source": "Dark Reading",
       "source_category": "news",
       "source_color": "#9b59b6",
       "published": "2026-12-21T23:18:38+00:00",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "tags": []
     },
     {
@@ -334,28 +576,6 @@
       "tags": []
     },
     {
-      "id": "1f71b050f1ddf6bc6b92f241e6a8c544",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-21T19:52:37+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "0459a34573ae0071af1ef0258aeb0081",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-21T19:36:02+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
       "id": "0cd2ee7a90b4d7c3ae8758f2f34480ea",
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
@@ -364,39 +584,6 @@
       "source_color": "#9b59b6",
       "published": "2026-12-21T19:31:58+00:00",
       "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-      "tags": []
-    },
-    {
-      "id": "c98aa86c1034c9b59fe1eb9c0e4acbd7",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-21T19:02:59+00:00",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "tags": []
-    },
-    {
-      "id": "8db2ae057aaecdc86471668d7a2fdecf",
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-21T17:05:56+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "843ae4cbff43d09d66eb6906c71b3cf1",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-21T16:01:21+00:00",
-      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
       "tags": []
     },
     {
@@ -411,32 +598,6 @@
       "tags": []
     },
     {
-      "id": "8d79c9c9fd1cf85e4cb0f2def42a63b2",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-21T15:26:55+00:00",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "e3462a33cc96bac5db2ba13817318398",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-21T15:01:11+00:00",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
       "id": "3d2aa9cdccfb02433a7eeb0053f0ad4f",
       "title": "America's Cybersecurity Wake-Up Call",
       "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
@@ -448,17 +609,15 @@
       "tags": []
     },
     {
-      "id": "67d06070a9d8d5a26073690489b78c23",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-21T12:56:24+00:00",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-      "tags": [
-        "BREACH"
-      ]
+      "id": "ba7914033050051af220f20e04e0522c",
+      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+      "source": "Hacker News",
+      "source_category": "community",
+      "source_color": "#ff6600",
+      "published": "2026-12-21T13:45:26+00:00",
+      "summary": "Comments",
+      "tags": []
     },
     {
       "id": "505440700d7c658af60d40763da06ff3",
@@ -481,19 +640,6 @@
       "published": "2026-12-21T12:02:10+00:00",
       "summary": "Of course Meta is spying on your conversations with its AI models how could they resist? Now they ve made it official, with something called interests : We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta s other apps, including Instagram and Facebook. This will help personalize your experienc…",
       "tags": []
-    },
-    {
-      "id": "525734b26e51e32bb100d62740892669",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-21T11:38:02+00:00",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "tags": [
-        "BREACH"
-      ]
     },
     {
       "id": "9a3a5e23aa0dbeb1c9dbacb04f77979d",
@@ -531,39 +677,6 @@
       "tags": []
     },
     {
-      "id": "6a83113f6997d2e27b974d055c07fa9e",
-      "title": "Simulated Violin",
-      "url": "https://www.virtu.is/p/simulated-violin",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-21T10:33:00+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "812fb1c86456ad8000af4d04e6433b1d",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-21T08:55:01+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "65532f93d2ec65a06f91bff6373faa79",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-21T03:53:54+00:00",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-      "tags": []
-    },
-    {
       "id": "b79dea25e06f4db4d6c4afee1d00abfe",
       "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
       "url": "https://isc.sans.edu/diary/rss/33642",
@@ -573,54 +686,6 @@
       "published": "2026-12-21T02:05:17+00:00",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "tags": []
-    },
-    {
-      "id": "fd6027f6ad0c03ad19b342ff5b04baac",
-      "title": "26,435 numbers: how small a neural TTS can get",
-      "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-20T22:49:13+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "63d960f596876d1e18e6b2dc7377be35",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-20T15:26:44+00:00",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "tags": [
-        "BREACH"
-      ]
-    },
-    {
-      "id": "c29d685fd077f8e1c979c1336a7a69cc",
-      "title": "The Sword Polisher Who Chooses Not to Finish",
-      "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
-      "source": "Hacker News",
-      "source_category": "community",
-      "source_color": "#ff6600",
-      "published": "2026-12-19T20:58:31+00:00",
-      "summary": "Comments",
-      "tags": []
-    },
-    {
-      "id": "40dc573059c285e42e5d2eee9a7ec8a3",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "source": "Bleeping Computer",
-      "source_category": "news",
-      "source_color": "#4a9eff",
-      "published": "2026-12-19T15:26:32+00:00",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-      "tags": [
-        "PATCH"
-      ]
     },
     {
       "id": "f90d00b2a0439a8d890bab7717e59c27",
@@ -838,17 +903,6 @@
       "tags": []
     },
     {
-      "id": "68e7806957d4fdf02f33258f283cc212",
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-16T15:38:20+00:00",
-      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-      "tags": []
-    },
-    {
       "id": "6f68e58d0a89d165dd96ec907d14865a",
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
       "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
@@ -873,17 +927,6 @@
       "tags": []
     },
     {
-      "id": "d4743c048b5b4cb06576cb814f2000ee",
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33630",
-      "source": "SANS ISC",
-      "source_category": "threat-intel",
-      "source_color": "#e74c3c",
-      "published": "2026-12-16T04:25:11+00:00",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "tags": []
-    },
-    {
       "id": "5158dc350151547e1ba4f6b148aadd08",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -905,41 +948,6 @@
       "source_color": "#9b59b6",
       "published": "2026-12-16T01:00:00+00:00",
       "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-      "tags": []
-    },
-    {
-      "id": "4a1ded8a15fb3166a4ade0ab57eeec33",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-15T22:27:20+00:00",
-      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-      "tags": [
-        "RANSOMWARE"
-      ]
-    },
-    {
-      "id": "7252c09447d55fcb23239f19de7abf6e",
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-15T22:23:42+00:00",
-      "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-      "tags": []
-    },
-    {
-      "id": "aab39e36ad7d728545ae9626dc5ec36d",
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "source": "Dark Reading",
-      "source_category": "news",
-      "source_color": "#9b59b6",
-      "published": "2026-12-15T22:06:45+00:00",
-      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
       "tags": []
     },
     {
@@ -995,17 +1003,6 @@
       "source_color": "#ff6b35",
       "published": "2026-12-11T13:07:34+00:00",
       "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet…",
-      "tags": []
-    },
-    {
-      "id": "1f849efb74f1631329818eb1711a7c54",
-      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-      "source": "Schneier on Security",
-      "source_category": "analysis",
-      "source_color": "#2ecc71",
-      "published": "2026-12-11T12:04:04+00:00",
-      "summary": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You ve lost the money. This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you ve given money to. If I can slip an account tha…",
       "tags": []
     },
     {
